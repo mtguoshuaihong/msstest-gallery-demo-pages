@@ -1,0 +1,22 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="passCardBg" x1="18" y1="20" x2="78" y2="76" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#64F2C8"/>
+      <stop offset="1" stop-color="#17B98B"/>
+    </linearGradient>
+    <linearGradient id="passCardGlow" x1="24" y1="18" x2="66" y2="72" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFFFF" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity=".08"/>
+    </linearGradient>
+    <filter id="passCardShadow" x="8" y="11" width="80" height="78" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#00A878" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <path d="M16 30C16 24.477 20.477 20 26 20h44c5.523 0 10 4.477 10 10v36c0 5.523-4.477 10-10 10H26c-5.523 0-10-4.477-10-10V30Z" fill="url(#passCardBg)" filter="url(#passCardShadow)"/>
+  <path d="M22 32c0-3.314 2.686-6 6-6h40c3.314 0 6 2.686 6 6v4H22v-4Z" fill="url(#passCardGlow)"/>
+  <path d="M28 44h40M28 55h23" stroke="#D9FFF3" stroke-width="4" stroke-linecap="round"/>
+  <path d="M61 59l4 4 9-10" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="27" cy="21" r="4" fill="#FFFFFF"/>
+  <circle cx="69" cy="75" r="5" fill="#B9FFE7"/>
+  <path d="M34 64h18" stroke="#0E8B68" stroke-width="5" stroke-linecap="round" opacity=".45"/>
+</svg>

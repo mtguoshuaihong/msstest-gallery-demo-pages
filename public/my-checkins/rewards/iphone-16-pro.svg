@@ -1,0 +1,29 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="phoneBody" x1="28" y1="16" x2="72" y2="80" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F8E9D8"/>
+      <stop offset=".52" stop-color="#C8B29F"/>
+      <stop offset="1" stop-color="#6E625C"/>
+    </linearGradient>
+    <linearGradient id="phoneScreen" x1="44" y1="20" x2="74" y2="76" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D1A1B"/>
+      <stop offset=".5" stop-color="#09090B"/>
+      <stop offset="1" stop-color="#FF6A22"/>
+    </linearGradient>
+    <filter id="phoneShadow" x="13" y="8" width="75" height="84" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="11" stdDeviation="8" flood-color="#FF6633" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect x="25" y="18" width="31" height="62" rx="8" fill="url(#phoneBody)" filter="url(#phoneShadow)"/>
+  <circle cx="35" cy="30" r="4.5" fill="#1E1E22"/>
+  <circle cx="47" cy="30" r="4.5" fill="#1E1E22"/>
+  <circle cx="35" cy="42" r="4.5" fill="#1E1E22"/>
+  <circle cx="46" cy="41" r="2.2" fill="#FFFFFF" opacity=".78"/>
+  <rect x="43" y="16" width="29" height="64" rx="8" fill="#F6D8B9"/>
+  <rect x="46" y="19" width="23" height="58" rx="6" fill="url(#phoneScreen)"/>
+  <path d="M50 58c7-10 11-12 16-13" stroke="#FF8B26" stroke-width="2.5" stroke-linecap="round" opacity=".88"/>
+  <path d="M48 42c8 2 12 8 17 18" stroke="#FF6633" stroke-width="2" stroke-linecap="round" opacity=".72"/>
+  <rect x="54" y="21" width="8" height="2.5" rx="1.25" fill="#050506"/>
+  <circle cx="74" cy="22" r="7" fill="#FFF0C4"/>
+  <path d="M72 22l2 2 4-5" stroke="#FF6A22" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

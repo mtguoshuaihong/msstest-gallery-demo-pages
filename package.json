@@ -1,0 +1,32 @@
+{
+  "name": "dianping-checkin-demo",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b tsconfig.app.json && vite build",
+    "preview": "vite preview",
+    "split:modules": "node scripts/split-chunks.mjs && node scripts/patch-chunk-01.mjs",
+    "patch:chunk-01": "node scripts/patch-chunk-01.mjs",
+    "inject:page-globals": "node scripts/inject-page-globals.mjs",
+    "verify:runtime": "node scripts/verify-runtime.mjs",
+    "refine:legacy": "node scripts/refine-legacy.mjs",
+    "inject:my-checkins-data": "node scripts/inject-my-checkins-data.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.14.0"
+  },
+  "devDependencies": {
+    "@babel/parser": "^8.0.0",
+    "@babel/types": "^8.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^4.7.0",
+    "happy-dom": "^20.10.6",
+    "typescript": "^5.9.0",
+    "vite": "^6.4.0"
+  }
+}
